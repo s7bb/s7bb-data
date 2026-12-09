@@ -1,25 +1,9 @@
 {
-  "generated_at": "2026-12-09T00:00:00.059480+00:00",
+  "generated_at": "2026-12-09T01:00:00.065614+00:00",
   "station": "Baierbrunn",
   "line": "S7",
   "window_days": 7,
   "arrivals": [
-    {
-      "train_id": "3896499363414029360-2612020134-12",
-      "line": "S7",
-      "station": "Baierbrunn",
-      "direction": "Wolfratshausen",
-      "direction_bucket": "wolfratshausen",
-      "scheduled_time": "2026-12-02T01:00:00+00:00",
-      "actual_time": "2026-12-02T01:01:00+00:00",
-      "delay_minutes": 1,
-      "cancelled": false,
-      "train_number": "8734",
-      "terminus_status": "arrived",
-      "terminus_delay_minutes": 5,
-      "terminus_short_turn_station": null,
-      "disruption": null
-    },
     {
       "train_id": "7445422947788705273-2612020423-5",
       "line": "S7",
@@ -14539,8 +14523,8 @@
       "direction": "Wolfratshausen",
       "direction_bucket": "wolfratshausen",
       "scheduled_time": "2026-12-09T00:00:00+00:00",
-      "actual_time": "2026-12-09T00:02:00+00:00",
-      "delay_minutes": 2,
+      "actual_time": "2026-12-09T00:01:00+00:00",
+      "delay_minutes": 1,
       "cancelled": false,
       "train_number": "8728",
       "terminus_status": "arrived",
@@ -14563,15 +14547,31 @@
       "terminus_delay_minutes": 2,
       "terminus_short_turn_station": null,
       "disruption": null
+    },
+    {
+      "train_id": "3896499363414029360-2612090134-12",
+      "line": "S7",
+      "station": "Baierbrunn",
+      "direction": "Wolfratshausen",
+      "direction_bucket": "wolfratshausen",
+      "scheduled_time": "2026-12-09T01:00:00+00:00",
+      "actual_time": "2026-12-09T01:01:00+00:00",
+      "delay_minutes": 1,
+      "cancelled": false,
+      "train_number": "8734",
+      "terminus_status": "arrived",
+      "terminus_delay_minutes": 3,
+      "terminus_short_turn_station": null,
+      "disruption": null
     }
   ],
   "aggregates": {
     "today": {
-      "total": 4,
+      "total": 5,
       "on_time": 0,
-      "late": 4,
+      "late": 5,
       "cancelled": 0,
-      "avg_delay_min": 2.2,
+      "avg_delay_min": 1.8,
       "by_direction": {
         "muenchen": {
           "total": 2,
@@ -14582,11 +14582,11 @@
           "missing": 0
         },
         "wolfratshausen": {
-          "total": 2,
+          "total": 3,
           "on_time": 0,
-          "late": 2,
+          "late": 3,
           "cancelled": 0,
-          "avg_delay_min": 2.5,
+          "avg_delay_min": 1.7,
           "missing": 0
         }
       }
@@ -14625,7 +14625,8 @@
       ],
       "wolfratshausen": [
         "2026-12-08T23:20:00+00:00",
-        "2026-12-09T00:00:00+00:00"
+        "2026-12-09T00:00:00+00:00",
+        "2026-12-09T01:00:00+00:00"
       ]
     }
   },
@@ -14638,7 +14639,7 @@
     {
       "bucket": "wolfratshausen",
       "zero_match_streak": 0,
-      "updated_at": "2026-12-08T23:55:00.507305+00:00"
+      "updated_at": "2026-12-09T00:55:00.536337+00:00"
     }
   ]
 }
