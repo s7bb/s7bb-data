@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:00:00.295958+00:00",
+  "generated_at": "2026-12-24T05:00:00.222992+00:00",
   "station": "Baierbrunn",
   "line": "S7",
   "period": "2026-12",
@@ -46183,26 +46183,74 @@
       "terminus_delay_minutes": 3,
       "terminus_short_turn_station": null,
       "disruption": null
+    },
+    {
+      "train_id": "-2579462683945696930-2612240503-5",
+      "line": "S7",
+      "station": "Baierbrunn",
+      "direction": "München Hbf Gl.27-36",
+      "direction_bucket": "muenchen",
+      "scheduled_time": "2026-12-24T04:20:00+00:00",
+      "actual_time": "2026-12-24T04:20:00+00:00",
+      "delay_minutes": 0,
+      "cancelled": false,
+      "train_number": "6717",
+      "terminus_status": "arrived",
+      "terminus_delay_minutes": 2,
+      "terminus_short_turn_station": null,
+      "disruption": null
+    },
+    {
+      "train_id": "8445574209073428919-2612240514-12",
+      "line": "S7",
+      "station": "Baierbrunn",
+      "direction": "Wolfratshausen",
+      "direction_bucket": "wolfratshausen",
+      "scheduled_time": "2026-12-24T04:40:00+00:00",
+      "actual_time": "2026-12-24T04:41:00+00:00",
+      "delay_minutes": 1,
+      "cancelled": false,
+      "train_number": "6712",
+      "terminus_status": "arrived",
+      "terminus_delay_minutes": 0,
+      "terminus_short_turn_station": null,
+      "disruption": null
+    },
+    {
+      "train_id": "-2839996166402188301-2612240543-5",
+      "line": "S7",
+      "station": "Baierbrunn",
+      "direction": "München Hbf Gl.27-36",
+      "direction_bucket": "muenchen",
+      "scheduled_time": "2026-12-24T05:00:00+00:00",
+      "actual_time": "2026-12-24T05:02:00+00:00",
+      "delay_minutes": 2,
+      "cancelled": false,
+      "train_number": "6721",
+      "terminus_status": "arrived",
+      "terminus_delay_minutes": 2,
+      "terminus_short_turn_station": null,
+      "disruption": null
     }
   ],
   "aggregates": {
-    "total": 2653,
-    "on_time": 609,
-    "late": 1981,
+    "total": 2656,
+    "on_time": 610,
+    "late": 1983,
     "cancelled": 63,
     "avg_delay_min": 2.4,
     "by_direction": {
       "muenchen": {
-        "total": 1336,
-        "on_time": 351,
-        "late": 951,
+        "total": 1338,
+        "on_time": 352,
+        "late": 952,
         "cancelled": 34,
         "avg_delay_min": 2.1
       },
       "wolfratshausen": {
-        "total": 1317,
+        "total": 1318,
         "on_time": 258,
-        "late": 1030,
+        "late": 1031,
         "cancelled": 29,
         "avg_delay_min": 2.8
       }
@@ -46395,11 +46443,11 @@
     },
     {
       "date": "2026-12-24",
-      "total": 3,
-      "on_time": 3,
-      "late": 0,
+      "total": 6,
+      "on_time": 4,
+      "late": 2,
       "cancelled": 0,
-      "avg_delay_min": 0.0
+      "avg_delay_min": 0.5
     }
   ],
   "daily_by_direction": {
@@ -46590,11 +46638,11 @@
       },
       {
         "date": "2026-12-24",
-        "total": 1,
-        "on_time": 1,
-        "late": 0,
+        "total": 3,
+        "on_time": 2,
+        "late": 1,
         "cancelled": 0,
-        "avg_delay_min": 0.0
+        "avg_delay_min": 0.7
       }
     ],
     "wolfratshausen": [
@@ -46784,11 +46832,11 @@
       },
       {
         "date": "2026-12-24",
-        "total": 2,
+        "total": 3,
         "on_time": 2,
-        "late": 0,
+        "late": 1,
         "cancelled": 0,
-        "avg_delay_min": 0.0
+        "avg_delay_min": 0.3
       }
     ]
   }
