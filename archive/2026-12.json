@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:00:00.220747+00:00",
+  "generated_at": "2026-12-24T14:00:00.219419+00:00",
   "station": "Baierbrunn",
   "line": "S7",
   "period": "2026-12",
@@ -46959,8 +46959,8 @@
       "direction": "Wolfratshausen",
       "direction_bucket": "wolfratshausen",
       "scheduled_time": "2026-12-24T13:00:00+00:00",
-      "actual_time": "2026-12-24T13:02:00+00:00",
-      "delay_minutes": 2,
+      "actual_time": "2026-12-24T13:01:00+00:00",
+      "delay_minutes": 1,
       "cancelled": false,
       "train_number": "6762",
       "terminus_status": "arrived",
@@ -46975,10 +46975,106 @@
       "direction": "München Hbf Gl.27-36",
       "direction_bucket": "muenchen",
       "scheduled_time": "2026-12-24T13:00:00+00:00",
-      "actual_time": "2026-12-24T13:02:00+00:00",
-      "delay_minutes": 2,
+      "actual_time": "2026-12-24T13:01:00+00:00",
+      "delay_minutes": 1,
       "cancelled": false,
       "train_number": "6769",
+      "terminus_status": "arrived",
+      "terminus_delay_minutes": 3,
+      "terminus_short_turn_station": null,
+      "disruption": null
+    },
+    {
+      "train_id": "-200710167389055606-2612241403-5",
+      "line": "S7",
+      "station": "Baierbrunn",
+      "direction": "München Hbf Gl.27-36",
+      "direction_bucket": "muenchen",
+      "scheduled_time": "2026-12-24T13:20:00+00:00",
+      "actual_time": "2026-12-24T13:22:00+00:00",
+      "delay_minutes": 2,
+      "cancelled": false,
+      "train_number": "6771",
+      "terminus_status": "arrived",
+      "terminus_delay_minutes": 3,
+      "terminus_short_turn_station": null,
+      "disruption": null
+    },
+    {
+      "train_id": "-4895940121329846812-2612241354-12",
+      "line": "S7",
+      "station": "Baierbrunn",
+      "direction": "Wolfratshausen",
+      "direction_bucket": "wolfratshausen",
+      "scheduled_time": "2026-12-24T13:20:00+00:00",
+      "actual_time": "2026-12-24T13:22:00+00:00",
+      "delay_minutes": 2,
+      "cancelled": false,
+      "train_number": "6764",
+      "terminus_status": "arrived",
+      "terminus_delay_minutes": 5,
+      "terminus_short_turn_station": null,
+      "disruption": null
+    },
+    {
+      "train_id": "-3055705683960046530-2612241414-12",
+      "line": "S7",
+      "station": "Baierbrunn",
+      "direction": "Wolfratshausen",
+      "direction_bucket": "wolfratshausen",
+      "scheduled_time": "2026-12-24T13:40:00+00:00",
+      "actual_time": "2026-12-24T13:42:00+00:00",
+      "delay_minutes": 2,
+      "cancelled": false,
+      "train_number": "6766",
+      "terminus_status": "arrived",
+      "terminus_delay_minutes": 0,
+      "terminus_short_turn_station": null,
+      "disruption": null
+    },
+    {
+      "train_id": "-382087224959868875-2612241423-5",
+      "line": "S7",
+      "station": "Baierbrunn",
+      "direction": "München Hbf Gl.27-36",
+      "direction_bucket": "muenchen",
+      "scheduled_time": "2026-12-24T13:40:00+00:00",
+      "actual_time": "2026-12-24T13:42:00+00:00",
+      "delay_minutes": 2,
+      "cancelled": false,
+      "train_number": "6773",
+      "terminus_status": "arrived",
+      "terminus_delay_minutes": 0,
+      "terminus_short_turn_station": null,
+      "disruption": null
+    },
+    {
+      "train_id": "3605802904369777069-2612241434-12",
+      "line": "S7",
+      "station": "Baierbrunn",
+      "direction": "Wolfratshausen",
+      "direction_bucket": "wolfratshausen",
+      "scheduled_time": "2026-12-24T14:00:00+00:00",
+      "actual_time": "2026-12-24T14:01:00+00:00",
+      "delay_minutes": 1,
+      "cancelled": false,
+      "train_number": "6768",
+      "terminus_status": "arrived",
+      "terminus_delay_minutes": 3,
+      "terminus_short_turn_station": null,
+      "disruption": null
+    },
+    {
+      "train_id": "400099254774305151-2612241443-5",
+      "line": "S7",
+      "station": "Baierbrunn",
+      "direction": "München Hbf Gl.27-36",
+      "direction_bucket": "muenchen",
+      "scheduled_time": "2026-12-24T14:00:00+00:00",
+      "actual_time": "2026-12-24T14:02:00+00:00",
+      "delay_minutes": 2,
+      "cancelled": false,
+      "train_number": "6775",
       "terminus_status": "arrived",
       "terminus_delay_minutes": 3,
       "terminus_short_turn_station": null,
@@ -46986,23 +47082,23 @@
     }
   ],
   "aggregates": {
-    "total": 2703,
+    "total": 2709,
     "on_time": 633,
-    "late": 2007,
+    "late": 2013,
     "cancelled": 63,
     "avg_delay_min": 2.4,
     "by_direction": {
       "muenchen": {
-        "total": 1362,
+        "total": 1365,
         "on_time": 365,
-        "late": 963,
+        "late": 966,
         "cancelled": 34,
         "avg_delay_min": 2.1
       },
       "wolfratshausen": {
-        "total": 1341,
+        "total": 1344,
         "on_time": 268,
-        "late": 1044,
+        "late": 1047,
         "cancelled": 29,
         "avg_delay_min": 2.8
       }
@@ -47195,11 +47291,11 @@
     },
     {
       "date": "2026-12-24",
-      "total": 53,
+      "total": 59,
       "on_time": 27,
-      "late": 26,
+      "late": 32,
       "cancelled": 0,
-      "avg_delay_min": 0.6
+      "avg_delay_min": 0.7
     }
   ],
   "daily_by_direction": {
@@ -47390,11 +47486,11 @@
       },
       {
         "date": "2026-12-24",
-        "total": 27,
+        "total": 30,
         "on_time": 15,
-        "late": 12,
+        "late": 15,
         "cancelled": 0,
-        "avg_delay_min": 0.6
+        "avg_delay_min": 0.7
       }
     ],
     "wolfratshausen": [
@@ -47584,11 +47680,11 @@
       },
       {
         "date": "2026-12-24",
-        "total": 26,
+        "total": 29,
         "on_time": 12,
-        "late": 14,
+        "late": 17,
         "cancelled": 0,
-        "avg_delay_min": 0.7
+        "avg_delay_min": 0.8
       }
     ]
   }
