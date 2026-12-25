@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:00:00.481128+00:00",
+  "generated_at": "2026-12-25T00:00:00.276663+00:00",
   "station": "Baierbrunn",
   "line": "S7",
   "period": "2026-12",
@@ -47793,26 +47793,90 @@
       "terminus_delay_minutes": 2,
       "terminus_short_turn_station": null,
       "disruption": null
+    },
+    {
+      "train_id": "1158215719295097093-2612250003-5",
+      "line": "S7",
+      "station": "Baierbrunn",
+      "direction": "München Hbf Gl.27-36",
+      "direction_bucket": "muenchen",
+      "scheduled_time": "2026-12-24T23:20:00+00:00",
+      "actual_time": "2026-12-24T23:20:00+00:00",
+      "delay_minutes": 0,
+      "cancelled": false,
+      "train_number": "8731",
+      "terminus_status": "arrived",
+      "terminus_delay_minutes": 0,
+      "terminus_short_turn_station": null,
+      "disruption": null
+    },
+    {
+      "train_id": "4696518332274385163-2612242354-12",
+      "line": "S7",
+      "station": "Baierbrunn",
+      "direction": "Wolfratshausen",
+      "direction_bucket": "wolfratshausen",
+      "scheduled_time": "2026-12-24T23:20:00+00:00",
+      "actual_time": "2026-12-24T23:21:00+00:00",
+      "delay_minutes": 1,
+      "cancelled": false,
+      "train_number": "8724",
+      "terminus_status": "arrived",
+      "terminus_delay_minutes": 4,
+      "terminus_short_turn_station": null,
+      "disruption": null
+    },
+    {
+      "train_id": "-4646435823797920390-2612250034-12",
+      "line": "S7",
+      "station": "Baierbrunn",
+      "direction": "Wolfratshausen",
+      "direction_bucket": "wolfratshausen",
+      "scheduled_time": "2026-12-25T00:00:00+00:00",
+      "actual_time": "2026-12-25T00:02:00+00:00",
+      "delay_minutes": 2,
+      "cancelled": false,
+      "train_number": "8728",
+      "terminus_status": "arrived",
+      "terminus_delay_minutes": 4,
+      "terminus_short_turn_station": null,
+      "disruption": null
+    },
+    {
+      "train_id": "-5015977148636198963-2612250043-5",
+      "line": "S7",
+      "station": "Baierbrunn",
+      "direction": "München Hbf Gl.27-36",
+      "direction_bucket": "muenchen",
+      "scheduled_time": "2026-12-25T00:00:00+00:00",
+      "actual_time": "2026-12-25T00:01:00+00:00",
+      "delay_minutes": 1,
+      "cancelled": false,
+      "train_number": "8735",
+      "terminus_status": "arrived",
+      "terminus_delay_minutes": 2,
+      "terminus_short_turn_station": null,
+      "disruption": null
     }
   ],
   "aggregates": {
-    "total": 2753,
-    "on_time": 651,
-    "late": 2039,
+    "total": 2757,
+    "on_time": 652,
+    "late": 2042,
     "cancelled": 63,
     "avg_delay_min": 2.4,
     "by_direction": {
       "muenchen": {
-        "total": 1387,
-        "on_time": 374,
-        "late": 979,
+        "total": 1389,
+        "on_time": 375,
+        "late": 980,
         "cancelled": 34,
         "avg_delay_min": 2.0
       },
       "wolfratshausen": {
-        "total": 1366,
+        "total": 1368,
         "on_time": 277,
-        "late": 1060,
+        "late": 1062,
         "cancelled": 29,
         "avg_delay_min": 2.7
       }
@@ -48005,11 +48069,19 @@
     },
     {
       "date": "2026-12-24",
-      "total": 103,
-      "on_time": 45,
-      "late": 58,
+      "total": 105,
+      "on_time": 46,
+      "late": 59,
       "cancelled": 0,
       "avg_delay_min": 0.7
+    },
+    {
+      "date": "2026-12-25",
+      "total": 2,
+      "on_time": 0,
+      "late": 2,
+      "cancelled": 0,
+      "avg_delay_min": 1.5
     }
   ],
   "daily_by_direction": {
@@ -48200,11 +48272,19 @@
       },
       {
         "date": "2026-12-24",
-        "total": 52,
-        "on_time": 24,
+        "total": 53,
+        "on_time": 25,
         "late": 28,
         "cancelled": 0,
         "avg_delay_min": 0.7
+      },
+      {
+        "date": "2026-12-25",
+        "total": 1,
+        "on_time": 0,
+        "late": 1,
+        "cancelled": 0,
+        "avg_delay_min": 1.0
       }
     ],
     "wolfratshausen": [
@@ -48394,11 +48474,19 @@
       },
       {
         "date": "2026-12-24",
-        "total": 51,
+        "total": 52,
         "on_time": 21,
-        "late": 30,
+        "late": 31,
         "cancelled": 0,
         "avg_delay_min": 0.8
+      },
+      {
+        "date": "2026-12-25",
+        "total": 1,
+        "on_time": 0,
+        "late": 1,
+        "cancelled": 0,
+        "avg_delay_min": 2.0
       }
     ]
   }
