@@ -1,25 +1,9 @@
 {
-  "generated_at": "2026-12-31T00:00:00.052894+00:00",
+  "generated_at": "2026-12-31T01:00:00.057325+00:00",
   "station": "Baierbrunn",
   "line": "S7",
   "window_days": 7,
   "arrivals": [
-    {
-      "train_id": "3896499363414029360-2612240134-12",
-      "line": "S7",
-      "station": "Baierbrunn",
-      "direction": "Wolfratshausen",
-      "direction_bucket": "wolfratshausen",
-      "scheduled_time": "2026-12-24T01:00:00+00:00",
-      "actual_time": "2026-12-24T01:00:00+00:00",
-      "delay_minutes": 0,
-      "cancelled": false,
-      "train_number": "8734",
-      "terminus_status": "arrived",
-      "terminus_delay_minutes": 3,
-      "terminus_short_turn_station": null,
-      "disruption": null
-    },
     {
       "train_id": "-2579462683945696930-2612240503-5",
       "line": "S7",
@@ -12737,8 +12721,8 @@
       "direction": "Wolfratshausen",
       "direction_bucket": "wolfratshausen",
       "scheduled_time": "2026-12-31T00:00:00+00:00",
-      "actual_time": "2026-12-31T00:02:00+00:00",
-      "delay_minutes": 2,
+      "actual_time": "2026-12-31T00:31:00+00:00",
+      "delay_minutes": 31,
       "cancelled": false,
       "train_number": "8728",
       "terminus_status": "arrived",
@@ -12758,8 +12742,8 @@
       "direction": "München Hbf Gl.27-36",
       "direction_bucket": "muenchen",
       "scheduled_time": "2026-12-31T00:00:00+00:00",
-      "actual_time": "2026-12-31T00:01:00+00:00",
-      "delay_minutes": 1,
+      "actual_time": "2026-12-31T00:54:00+00:00",
+      "delay_minutes": 54,
       "cancelled": false,
       "train_number": "8735",
       "terminus_status": "arrived",
@@ -12771,55 +12755,71 @@
         "cause_text": null,
         "window": null
       }
+    },
+    {
+      "train_id": "3896499363414029360-2612310134-12",
+      "line": "S7",
+      "station": "Baierbrunn",
+      "direction": "Wolfratshausen",
+      "direction_bucket": "wolfratshausen",
+      "scheduled_time": "2026-12-31T01:00:00+00:00",
+      "actual_time": "2026-12-31T01:48:00+00:00",
+      "delay_minutes": 48,
+      "cancelled": false,
+      "train_number": "8734",
+      "terminus_status": "arrived",
+      "terminus_delay_minutes": 50,
+      "terminus_short_turn_station": null,
+      "disruption": null
     }
   ],
   "aggregates": {
     "today": {
-      "total": 4,
+      "total": 5,
       "on_time": 0,
-      "late": 4,
+      "late": 5,
       "cancelled": 0,
-      "avg_delay_min": 7.2,
+      "avg_delay_min": 31.8,
       "by_direction": {
         "muenchen": {
           "total": 2,
           "on_time": 0,
           "late": 2,
           "cancelled": 0,
-          "avg_delay_min": 7.5,
+          "avg_delay_min": 34.0,
           "missing": 0
         },
         "wolfratshausen": {
-          "total": 2,
+          "total": 3,
           "on_time": 0,
-          "late": 2,
+          "late": 3,
           "cancelled": 0,
-          "avg_delay_min": 7.0,
+          "avg_delay_min": 30.3,
           "missing": 0
         }
       }
     },
     "last_7_days": {
       "total": 768,
-      "on_time": 232,
-      "late": 523,
+      "on_time": 231,
+      "late": 524,
       "cancelled": 13,
-      "avg_delay_min": 1.8,
+      "avg_delay_min": 1.9,
       "by_direction": {
         "muenchen": {
           "total": 386,
           "on_time": 122,
           "late": 257,
           "cancelled": 7,
-          "avg_delay_min": 1.6,
+          "avg_delay_min": 1.8,
           "missing": 0
         },
         "wolfratshausen": {
           "total": 382,
-          "on_time": 110,
-          "late": 266,
+          "on_time": 109,
+          "late": 267,
           "cancelled": 6,
-          "avg_delay_min": 1.9,
+          "avg_delay_min": 2.1,
           "missing": 0
         }
       }
@@ -12833,7 +12833,8 @@
       ],
       "wolfratshausen": [
         "2026-12-30T23:20:00+00:00",
-        "2026-12-31T00:00:00+00:00"
+        "2026-12-31T00:00:00+00:00",
+        "2026-12-31T01:00:00+00:00"
       ]
     }
   },
@@ -12846,7 +12847,7 @@
     {
       "bucket": "wolfratshausen",
       "zero_match_streak": 0,
-      "updated_at": "2026-12-30T23:55:00.509249+00:00"
+      "updated_at": "2026-12-31T00:55:00.482987+00:00"
     }
   ]
 }
